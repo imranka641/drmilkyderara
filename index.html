@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Milky Derara Specialty Dental Clinic | Addis Ababa</title>
+    <meta name="description" content="Professional, 5-star rated dental care in Welosefer, Addis Ababa. Book your appointment with Dr. Milky Derara today.">
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts Framework -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        brand: {
+                            50: '#f0fdfa',
+                            100: '#ccfbf1',
+                            600: '#0d9488',
+                            700: '#0f766e',
+                            900: '#115e59',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+    <!-- Premium Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                <!-- Branding Elements Layout -->
+                <div class="flex items-center gap-3">
+                    <div class="bg-brand-100 p-2.5 rounded-xl text-brand-600 shadow-sm shadow-brand-600/10">
+                        <i class="fa-solid fa-tooth text-2xl"></i>
+                    </div>
+                    <div>
+                        <span class="block font-bold text-xl text-slate-900 tracking-tight leading-none">Dr. Milky Derara</span>
+                        <span class="text-xs font-semibold text-brand-600 uppercase tracking-widest mt-1 block">Specialty Dental Clinic</span>
+                    </div>
+                </div>
+                
+                <!-- Desktop Link Directives -->
+                <div class="hidden md:flex items-center gap-8 font-medium text-sm text-slate-600">
+                    <a href="#about" class="hover:text-brand-600 transition-colors">Why Choose Us</a>
+                    <a href="#services" class="hover:text-brand-600 transition-colors">Our Services</a>
+                    <a href="#location" class="hover:text-brand-600 transition-colors">Location & Hours</a>
+                    <a href="#book" class="bg-brand-600 text-white px-5 py-2.5 rounded-xl hover:bg-brand-700 transition shadow-lg shadow-brand-600/10 font-semibold flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i> Book Appointment
+                    </a>
+                </div>
+
+                <!-- Responsive Hamburger Trigger -->
+                <button id="mobile-menu-btn" class="md:hidden text-slate-700 p-2 rounded-xl hover:bg-slate-100 transition focus:outline-none" aria-label="Toggle Menu">
+                    <i class="fa-solid fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dynamic Dropdown Panel Layout -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-4 pt-2 pb-6 space-y-3 shadow-xl absolute w-full left-0 transition-all">
+            <a href="#about" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-600 font-medium hover:bg-slate-50 hover:text-brand-600">Why Choose Us</a>
+            <a href="#services" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-600 font-medium hover:bg-slate-50 hover:text-brand-600">Our Services</a>
+            <a href="#location" class="mobile-nav-link block py-2.5 px-3 rounded-lg text-slate-600 font-medium hover:bg-slate-50 hover:text-brand-600">Location & Hours</a>
+            <div class="pt-2">
+                <a href="#book" class="mobile-nav-link block text-center bg-brand-600 text-white px-4 py-3 rounded-xl font-semibold shadow-md shadow-brand-600/10">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Interactive Conversion Hero Block -->
+    <section class="relative bg-gradient-to-br from-brand-50 via-white to-white py-16 lg:py-24 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-7 space-y-6 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 bg-brand-100 text-brand-900 px-4 py-1.5 rounded-full text-xs font-bold tracking-wide uppercase shadow-sm">
+                    <i class="fa-solid fa-star text-amber-500"></i> 5.0 Rated Clinic in Addis Ababa
+                </div>
+                <h1 class="text-4xl sm:text-5xl font-extrabold text-slate-900 tracking-tight leading-[1.15]">
+                    Advanced Dental Care <br class="hidden sm:inline">with a <span class="text-brand-600">Humble Touch</span>
+                </h1>
+                <p class="text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                    Experience exceptional oral healthcare at Welosefer's premier specialty dental clinic. Led by Dr. Milky Derara, our professional team is committed to detailed care layouts, complete transparency, and total patient comfort.
+                </p>
+                <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                    <a href="#book" class="w-full sm:w-auto text-center bg-brand-600 text-white px-8 py-4 rounded-xl font-bold hover:bg-brand-700 transition shadow-lg shadow-brand-600/20 tracking-wide">
+                        Request Appointment
+                    </a>
+                    <a href="tel:+251938329999" class="w-full sm:w-auto text-center bg-white border border-slate-200 text-slate-700 px-8 py-4 rounded-xl font-bold hover:bg-slate-50 hover:border-slate-300 transition flex items-center justify-center gap-3 shadow-sm">
+                        <i class="fa-solid fa-phone text-brand-600"></i> +251 93 832 9999
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Graphic Medical Showcase Placeholder Layout -->
+            <div class="lg:col-span-5 relative">
+                <div class="relative mx-auto max-w-md lg:max-w-none aspect-[4/3] bg-gradient-to-tr from-brand-600 to-brand-900 rounded-3xl shadow-2xl flex flex-col items-center justify-center border border-white/10 overflow-hidden group">
+                    <div class="absolute inset-0 bg-slate-900/10 mix-blend-multiply"></div>
+                    <!-- Sample clinical stock environment display mapping -->
+                    <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80" alt="Dr. Milky Derara Clinical Space" class="absolute inset-0 w-full h-full object-cover opacity-45 group-hover:scale-105 transition duration-700">
+                    <div class="relative z-10 text-center p-6 text-white space-y-2">
+                        <i class="fa-solid fa-user-md text-4xl text-brand-100 drop-shadow"></i>
+                        <span class="block text-sm font-semibold tracking-wider uppercase text-brand-100">[ Dr. Milky Derara Profile Photo ]</span>
+                        <p class="text-xs text-white/80 max-w-xs">Welosefer Gorgoreos Square Medical Facility Showcase</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Core Pillars Benefits Grid Layout -->
+    <section id="about" class="py-20 bg-white border-y border-slate-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-4">
+            <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Why Choose Our Clinic?</h2>
+            <p class="text-lg text-slate-500 max-w-2xl mx-auto">Patient-first dentistry rooted in clear communication, clinical transparency, and deep structural trust.</p>
+            
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/60 text-left space-y-3 hover:shadow-xl hover:shadow-slate-100 transition duration-300">
+                    <div class="text-brand-600 bg-brand-100 w-12 h-12 rounded-xl flex items-center justify-center text-xl"><i class="fa-solid fa-hand-holding-heart"></i></div>
+                    <h3 class="font-bold text-lg text-slate-900">Humble & Gentle Care</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Highly praised by patients for taking time to clearly explain all treatment plan paths explicitly without rush.</p>
+                </div>
+                <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/60 text-left space-y-3 hover:shadow-xl hover:shadow-slate-100 transition duration-300">
+                    <div class="text-brand-600 bg-brand-100 w-12 h-12 rounded-xl flex items-center justify-center text-xl"><i class="fa-solid fa-pump-medical"></i></div>
+                    <h3 class="font-bold text-lg text-slate-900">Impeccable Hygiene</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">We strictly enforce elite sterilization processes and clean room aesthetics for your complete clinical safety.</p>
+                </div>
+                <div class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200/60 text-left space-y-3 hover:shadow-xl hover:shadow-slate-100 transition duration-300">
+                    <div class="text-brand-600 bg-brand-100 w-12 h-12 rounded-xl flex items-center justify-center text-xl"><i class="fa-solid fa-video"></i></div>
+                    <h3 class="font-bold text-lg text-slate-900">Patient Education</h3>
+                    <p class="text-slate-600 text-sm leading-relaxed">Active oral care insights translated through our modern clinical workflows and direct video consultations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Visual Grid Architecture Block -->
+    <section id="services" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
+            <div class="text-center max-w-3xl mx-auto space-y-2">
+                <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Our Specialized Treatments</h2>
+                <p class="text-lg text-slate-500">Comprehensive oral treatments engineered utilizing high-tier dental protocols.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 pt-8">
+                <!-- Service Unit 1 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/60 flex flex-col justify-between hover:border-brand-600/30 transition duration-300">
+                    <div>
+                        <div class="w-10 h-10 bg-brand-50 flex items-center justify-center rounded-xl text-brand-600 mb-4 font-bold"><i class="fa-solid fa-sparkles text-lg"></i></div>
+                        <h3 class="font-bold text-slate-900 text-base">Scaling & Polishing</h3>
+                        <p class="text-slate-500 text-xs sm:text-sm mt-2 leading-relaxed">Deep therapeutic extraction of plaque and advanced teeth scaling to protect gums.</p>
+                    </div>
+                </div>
+                <!-- Service Unit 2 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/60 flex flex-col justify-between hover:border-brand-600/30 transition duration-300">
+                    <div>
+                        <div class="w-10 h-10 bg-brand-50 flex items-center justify-center rounded-xl text-brand-600 mb-4 font-bold"><i class="fa-solid fa-user-doctor text-lg"></i></div>
+                        <h3 class="font-bold text-slate-900 text-base">Consultations</h3>
+                        <p class="text-slate-500 text-xs sm:text-sm mt-2 leading-relaxed">Detailed oral map profiles, diagnostic X-rays, and customized preventative planning schedules.</p>
+                    </div>
+                </div>
+                <!-- Service Unit 3 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/60 flex flex-col justify-between hover:border-brand-600/30 transition duration-300">
+                    <div>
+                        <div class="w-10 h-10 bg-brand-50 flex items-center justify-center rounded-xl text-brand-600 mb-4 font-bold"><i class="fa-solid fa-kit-medical text-lg"></i></div>
+                        <h3 class="font-bold text-slate-900 text-base">Tooth Extractions</h3>
+                        <p class="text-slate-500 text-xs sm:text-sm mt-2 leading-relaxed">Safe, micro-invasive root extractions minimizing physical bone trauma and recovery timelines.</p>
+                    </div>
+                </div>
+                <!-- Service Unit 4 -->
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200/60 flex flex-col justify-between hover:border-brand-600/30 transition duration-300">
+                    <div>
+                        <div class="w-10 h-10 bg-brand-50 flex items-center justify-center rounded-xl text-brand-600 mb-4 font-bold"><i class="fa-solid fa-teeth text-lg"></i></div>
+                        <h3 class="font-bold text-slate-900 text-base">Complex Orthodontics</h3>
+                        <p class="text-slate-500 text-xs sm:text-sm mt-2 leading-relaxed">Structural jaw realignment, cosmetic crown veneers, and specialty implants.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Logistics Mapping Location & Operations Component -->
+    <section id="location" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-12 gap-12 items-start">
+            <div class="lg:col-span-5 space-y-6">
+                <h2 class="text-3xl font-bold text-slate-900 tracking-tight">Visit Our Clinic</h2>
+                <p class="text-slate-500 leading-relaxed">Conveniently situated along the Welosefer arterial corridors with secure physical vehicle spaces.</p>
+                
+                <div class="space-y-6 border-t border-slate-100 pt-6">
+                    <div class="flex gap-4">
+                        <div class="text-brand-600 bg-brand-50 w-10 h-10 flex items-center justify-center rounded-xl mt-0.5"><i class="fa-solid fa-location-dot text-lg"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-950 text-base">Clinic Address</h4>
+                            <p class="text-slate-600 text-sm mt-1 leading-relaxed">Medco Building, 1st Floor, Gorgoreos Square,<br>Welosefer, Addis Ababa, Ethiopia.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="text-brand-600 bg-brand-50 w-10 h-10 flex items-center justify-center rounded-xl mt-0.5"><i class="fa-solid fa-clock text-lg"></i></div>
+                        <div>
+                            <h4 class="font-bold text-slate-950 text-base">Operating Hours</h4>
+                            <div class="bg-slate-50 border border-slate-200/60 rounded-2xl p-4 mt-2 max-w-sm">
+                                <ul class="text-slate-600 text-xs sm:text-sm space-y-2">
+                                    <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span class="font-semibold text-slate-900">Mon:</span> <span>8:30 AM – 12:00 AM (Midnight)</span></li>
+                                    <li class="flex justify-between border-b border-slate-200/60 pb-1.5"><span class="font-semibold text-slate-900">Tue - Sat:</span> <span class="text-brand-600 font-bold"><i class="fa-solid fa-circle text-[8px] mr-1 align-middle"></i> Open 24 Hours</span></li>
+                                    <li class="flex justify-between"><span class="font-semibold text-slate-900">Sun:</span> <span>12:00 AM – 6:30 AM</span></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Google Map Interactive Embed Container Viewport -->
+            <div class="lg:col-span-7 rounded-3xl overflow-hidden border border-slate-200 shadow-xl aspect-video w-full bg-slate-100 relative">
+                <iframe 
+                    class="w-full h-full border-0 absolute inset-0"
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3940.7347913361817!2d38.7752693!3d8.9965385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x164b850060938f37%3A0x6b306fc0c9a3bf9d!2sDr.%20Milky%20Derara%20Specialty%20Dental%20Clinic!5e0!3m2!1sen!2set!4v1710000000000!5m2!1sen!2set" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive WhatsApp Submission Booking Section -->
+    <section id="book" class="py-20 bg-slate-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-5 bg-[radial-gradient(#ccfbf1_1px,transparent_1px)] [background-size:20px_20px]"></div>
+        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-8">
+            <div class="text-center space-y-2">
+                <h2 class="text-3xl font-extrabold tracking-tight">Request an Appointment</h2>
+                <p class="text-slate-400 text-sm sm:text-base max-w-xl mx-auto">Complete this quick secure form. Your request parameters will instantly format directly into a WhatsApp session directly with the clinic reception.</p>
+            </div>
+
+            <form id="bookingForm" class="space-y-5 bg-slate-800/40 p-6 sm:p-10 rounded-3xl border border-slate-700/60 backdrop-blur-sm shadow-2xl">
+                <div class="space-y-2">
+                    <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-slate-400">Full Name</label>
+                    <input type="text" id="fullName" required class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition text-sm" placeholder="Abebe Bikila">
+                </div>
+
+                <div class="grid sm:grid-cols-2 gap-5">
+                    <div class="space-y-2">
+                        <label for="phoneNum" class="block text-xs font-bold uppercase tracking-wider text-slate-400">Phone Number</label>
+                        <input type="tel" id="phoneNum" required class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white placeholder-slate-500 focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition text-sm" placeholder="0911223344">
+                    </div>
+                    <div class="space-y-2">
+                        <label for="appointmentDate" class="block text-xs font-bold uppercase tracking-wider text-slate-400">Preferred Date</label>
+                        <input type="date" id="appointmentDate" required class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition text-sm">
+                    </div>
+                </div>
+
+                <div class="space-y-2">
+                    <label for="treatmentType" class="block text-xs font-bold uppercase tracking-wider text-slate-400">Reason for Visit</label>
+                    <select id="treatmentType" required class="w-full bg-slate-950 border border-slate-700 rounded-xl px-4 py-3.5 text-white focus:outline-none focus:border-brand-600 focus:ring-1 focus:ring-brand-600 transition text-sm">
+                        <option value="" disabled selected class="text-slate-500">Choose a primary service option</option>
+                        <option value="Routine Cleaning / Scaling">Routine Cleaning & Teeth Scaling</option>
+                        <option value="Comprehensive Consultation">Comprehensive Consultation</option>
+                        <option value="Tooth Pain / Extraction">Tooth Pain / Extraction Emergency</option>
+                        <option value="Orthodontics / Braces">Orthodontics / Structural Braces</option>
+                    </select>
+                </div>
+
+                <div class="pt-2">
+                    <button type="submit" class="w-full bg-brand-600 hover:bg-brand-700 text-white font-bold py-4 px-6 rounded-xl transition shadow-lg shadow-brand-600/20 flex items-center justify-center gap-3 tracking-wide text-sm sm:text-base">
+                        <i class="fa-brands fa-whatsapp text-xl"></i> Send Request via WhatsApp
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Minimalist Architectural Footer Layout -->
+    <footer class="bg-slate-950 text-slate-500 text-xs py-10 border-t border-slate-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-center sm:text-left">
+            <div class="space-y-1">
+                <p class="text-slate-400 font-semibold text-sm">&copy; 2026 Dr. Milky Derara Specialty Dental Clinic.</p>
+                <p>All rights reserved.</p>
+            </div>
+            <p class="text-slate-600 sm:max-w-xs leading-relaxed">Welosefer, Medco Building, 1st Floor, Gorgoreos Square, Addis Ababa, Ethiopia.</p>
+        </div>
+    </footer>
+
+    <!-- System Control Logic Scripts -->
+    <script>
+        // DOM Element Elements Mappings
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+        const bookingForm = document.getElementById('bookingForm');
+
+        // Toggle Mobile Hamburger Nav Menu Function
+        function toggleMobileMenu() {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileMenuBtn.querySelector('i');
+            icon.classList.toggle('fa-bars');
+            icon.classList.toggle('fa-xmark');
+        }
+
+        mobileMenuBtn.addEventListener('click', toggleMobileMenu);
+
+        // Auto-close overlay when a responsive routing node link is clicked
+        mobileNavLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (!mobileMenu.classList.contains('hidden')) {
+                    toggleMobileMenu();
+                }
+            });
+        });
+
+        // Intercept Form Submission and Route Directly into WhatsApp App Interface
+        bookingForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            // Collect Clean Raw Values from form input
+            const clientName = document.getElementById('fullName').value.trim();
+            const clientPhone = document.getElementById('phoneNum').value.trim();
+            const clientDate = document.getElementById('appointmentDate').value;
+            const chosenTreatment = document.getElementById('treatmentType').value;
+            
+            // Clinic Official Target Number Format (No spaces, no prefixed plus symbol)
+            const targetWhatsAppPhone = "251938329999"; 
+            
+            // Compile clean URL-Encoded text message string with clean structural bulleting
+            const textString = `Hello Dr. Milky Specialty Dental Clinic team,%0A%0AI would like to submit a dental appointment request through your clinic website:%0A%0A• *Patient Name:* ${encodeURIComponent(clientName)}%0A• *Contact Phone:* ${encodeURIComponent(clientPhone)}%0A• *Requested Date:* ${encodeURIComponent(clientDate)}%0A• *Required Service:* ${encodeURIComponent(chosenTreatment)}`;
+            
+            // Direct Native App/Web URI Target Formation
+            const secureWhatsAppUrl = `https://wa.me/${targetWhatsAppPhone}?text=${textString}`;
+            
+            // Direct action launch to execute redirection in a secure new browser layer context
+            window.open(secureWhatsAppUrl, '_blank');
+        });
+    </script>
+</body>
+</html>
